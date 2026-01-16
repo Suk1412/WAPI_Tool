@@ -1,0 +1,28 @@
+[ req ]
+distinguished_name = req_distinguished_name
+req_extensions = v3_req
+prompt = no
+
+[ req_distinguished_name ]
+C = CN
+ST = State
+L = City
+O = Organization
+OU = Unit
+CN = wapiecc192.example.com
+
+[ v3_req ]
+basicConstraints = CA:FALSE
+keyUsage = nonRepudiation, digitalSignature, keyEncipherment
+subjectKeyIdentifier = hash
+
+[ wapiecc192_curve ]
+# 将以下参数替换为您 wapiecc192 曲线的实际值
+# p, a, b, G, n, h 的十六进制表示
+# 示例格式，请务必替换为您的真实参数
+p = bdb6f4fe3e8b1d9e0da8c0d46f4c318cefe4afe3b6b8551f
+a = bb8e5e8fbc115e139fe6a814fe48aaa6f0ada1aa5df91985
+b = 1854bebdc31b21b7aefc80ab0ecd10d5b1b3308e6dbf11c1
+G = 04 4ad5f7048de709ad51236de65e4d4b482c836dc6e4106640 02bb3a02d4aaadacae24817a4ca3a1b014b5270432db27d2
+n = bdb6f4fe3e8b1d9e0da8c0d40fc962195dfae76f56564677
+h = 1
